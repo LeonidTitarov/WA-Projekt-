@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Carro - Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Carro</h1>
+    <p>Nejen na dálnici ale i v terénu</p>
+    <nav>
+        <ul>
+            <li><a href="#home">Domů</a></li>
+            <li><a href="#nabidka">Nabídka vozů</a></li>
+            <li><a href="#o-nas">O nás</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="home">
+    <h2>Vítejte v autosalonu Carro</h2>
+
+    <div style="max-width: 600px; margin: 30px auto;">
+        <img src="Maybach.jpeg" alt="Auto" style="width: 100%; height: 400px; object-fit: cover;">
+    </div>
+
+    <p>Carro jsme založili v roce 2015. Prodáváme <strong>kvalitní auta</strong> hlavně značky Mercedes a BMW.</p>
+    <p>Naše auta jsou <em>spolehlivá</em> a vhodná na dálnice i do terénu. Máme dobré ceny a férový přístup.</p>
+</main>
+
+<section id="nabidka">
+    <h2>Nabídka vozů</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Model</th>
+            <th>Rok</th>
+            <th>Motor</th>
+            <th>Cena</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Mercedes S-Class</td>
+            <td>2023</td>
+            <td>3.0 diesel</td>
+            <td>1 800 000 Kč</td>
+        </tr>
+        <tr>
+            <td>BMW X5</td>
+            <td>2022</td>
+            <td>3.0 diesel</td>
+            <td>1 450 000 Kč</td>
+        </tr>
+        <tr>
+            <td>Mercedes GLE</td>
+            <td>2023</td>
+            <td>2.0 diesel</td>
+            <td>1 600 000 Kč</td>
+        </tr>
+        <tr>
+            <td>BMW 5 Series</td>
+            <td>2022</td>
+            <td>2.0 benzín</td>
+            <td>1 100 000 Kč</td>
+        </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="o-nas">
+    <h2>O nás</h2>
+    <p>Máme 8 zaměstnanců a fungujeme už 8 let.</p>
+    <h3>Co nabízíme</h3>
+    <ul>
+        <li>Prodej aut</li>
+        <li>Servis</li>
+        <li>Testovací jízdy</li>
+        <li>Leasing</li>
+    </ul>
+    <h3>Otevírací doba</h3>
+    <ul>
+        <li>Po-Pá: 9:00 - 17:00</li>
+        <li>So: 10:00 - 14:00</li>
+    </ul>
+    <aside>
+        <p>"Máme rádi auta a rádi je prodáváme." - Jan Novák</p>
+    </aside>
+</section>
+
+<section id="kontakt">
+    <h2>Kontakt</h2>
+    <form>
+        <label for="jmeno">Jméno:</label>
+        <input type="text" id="jmeno" name="jmeno">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="znacka">Značka:</label>
+        <select id="znacka" name="znacka">
+            <option value="">Vyberte značku</option>
+            <option value="mercedes">Mercedes</option>
+            <option value="bmw">BMW</option>
+        </select>
+
+        <p>Testovací jízda?</p>
+        <input type="radio" id="ano" name="jizda" value="ano">
+        <label for="ano" style="display: inline;">Ano</label>
+        <input type="radio" id="ne" name="jizda" value="ne">
+        <label for="ne" style="display: inline;">Ne</label>
+        <br>
+        <input type="checkbox" id="souhlas" name="souhlas">
+        <label for="souhlas" style="display: inline;">Souhlasím se zpracováním údajů</label>
+        <br>
+        <button type="submit">Odeslat</button>
+    </form>
+</section>
+
+<footer>
+    <p>Adresa: Hlavní 50, Praha | Telefon: 777 888 999 | Email: info@carro.cz</p>
+
+</footer>
+
+</body>
+</html>
